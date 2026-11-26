@@ -7,13 +7,17 @@
     display: flex;
     align-items: center;
     justify-content: space-around;
-    
+    background-color: #F9F9F9;
 }
 
 .d2{
     display: flex;
     align-items: center;
     gap: 50px;
+}
+
+.hr{
+    background-color: #F9F9F9;
 }
 
 .h2{
@@ -48,6 +52,7 @@
     justify-content: space-around;
     align-items: center;
     padding: 110px;
+    background-color: #F9F9F9;
 }
 
 .h3{
@@ -57,6 +62,10 @@
 .p3{
     font-size: 20px;
     color: #767676;
+}
+
+.d5{
+    background-color: white;
 }
 
 
@@ -88,6 +97,7 @@
     flex-direction: column-reverse;
     align-items: center;
     padding: 0px;
+    margin-top: 30px;
  }
  .h3{
     font-size: 35px;
@@ -96,6 +106,19 @@
 
  .p3{
      text-align: center;
+ }
+
+ .p4{
+    text-align: start;
+ }
+ .h4{
+    text-align: start;
+ }
+
+ .d5{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
  }
 
  .b1{
