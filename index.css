@@ -148,7 +148,7 @@
 }
 
 .d14{
-    margin-left: 725px;
+    margin-left: 728px;
      margin-top: 50px;
 }
 
@@ -196,12 +196,36 @@
     padding: 100px;
 }
 
+.d20{
+    background-color: #69B99D;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 150px;
+}
+.d21{
+    display: flex;
+    gap: 30px;
+}
+.p13{
+    color: white;
+}
 
 @media (max-width: 550px){
+.d20{
+    display: block;
+    padding: 40px 30px;
+    margin: 0;
+}
+
 
 .d15{
     display: block;
     padding: 20px;
+}
+
+.d21{
+    margin-top: 30px;
 }
 
 .d19{
